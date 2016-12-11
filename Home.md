@@ -2,8 +2,8 @@
 
 #Installation Instructions
 * Run the Script in the **Db Scripts** Folder to create your tables
-* create a hard symbolic link to your Music or Media folder to  **Music Farm v2/Content/Media**
-* run **/Track/RecursiveSearch** to search the Media Folder and add tracks to the DB
+* Create a hard symbolic link to your Music or Media folder to  **Music Farm v2/Content/Media**
+* Run **/Track/RecursiveSearch** to search the Media Folder and add tracks to the DB
 
 ##Creating the hard symbolic link 
 `mklink /J [MediaFolderInMediaFarmer] [SourceMediaFolder]`
