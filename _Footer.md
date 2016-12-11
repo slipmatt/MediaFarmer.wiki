@@ -1,0 +1,1 @@
+(C) Copyright 2016 **Mawashi Entertainment**
