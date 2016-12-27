@@ -1,5 +1,3 @@
-For the purpose of this Wiki, assume that the server which hosts the API is **http://localhost:9090**
-
 # http://localhost:9090/api/Track
 
 ## Request
