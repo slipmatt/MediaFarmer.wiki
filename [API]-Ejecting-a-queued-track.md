@@ -1,5 +1,5 @@
 ## URL
-http://localhost:9090/api/Playhistory/Eject/7027
+http://localhost:9090/api/Playhistory/Eject/{ID}
 
 ## Request
 No Request
