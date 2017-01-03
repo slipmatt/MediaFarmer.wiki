@@ -5,9 +5,9 @@ http://localhost:9090/api/Playhistory/Que/1006
 No Request
 
 ## Response
-True
+{"Success":true,"Message":null}
 
 ***
 ID = TrackId
 ***
-The Response is True if the track is not currently in the queue or playing, if the track is currently playing or in the queue, False is returned and it is not added to the queue
+The Success is True if the track is not currently in the queue or playing, if the track is currently playing or in the queue, false is returned and it is not added to the queue
