@@ -5,10 +5,10 @@ http://localhost:9090/api/Playhistory/Eject/7027
 No Request
 
 ## Response
-True
+{"Success":true,"Message":null}
 
 ***
 ID = PlayHistoryId
 ***
-The Response is True if the track successfully ejected, if the track is not in the queue or an invalid PlayhistoryId is submitted, False is returned.
+The Success is True if the track successfully ejected, if the track is not in the queue or an invalid PlayhistoryId is submitted, False is returned.
 
